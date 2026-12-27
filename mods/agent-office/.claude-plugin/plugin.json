@@ -1,0 +1,6 @@
+{
+  "name": "agent-office",
+  "version": "0.1.0",
+  "description": "A startup office where every agent walks in, works at a desk and talks to its teammates",
+  "types": "./types/index.d.ts"
+}

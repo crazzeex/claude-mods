@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "crazzeex" },
+  "plugins": [
+    {
+      "name": "agent-office",
+      "source": "./mods/agent-office",
+      "description": "A startup office where every agent walks in, works at a desk and talks to its teammates"
+    }
+  ]
+}
