@@ -31,6 +31,10 @@ The office opens by itself in the Claude desktop app. The terminal shows a text 
 - `/office` opens the office.
 - `/office demo` plays a sample day with pretend agents, which use no tokens.
 
+## Licence
+
+[MIT](LICENSE), except the lettering credited below, which keeps its own licence.
+
 ## Credits
 
 The lettering is drawn from [Patrick Hand](https://fonts.google.com/specimen/Patrick+Hand) by Patrick Wagesreiter, under the SIL Open Font License 1.1. The licence is in `mods/agent-office/assets/`.
